@@ -4,7 +4,7 @@ import plotly.express as px
 
 # 1. Load Data
 # Assuming you have 'oil_data.csv' and 'Major events.csv'
-df = pd.read_csv('your_oil_price_file.csv')
+df = pd.read_csv('Data/BrentOilPrices.csv')
 df['Date'] = pd.to_datetime(df['Date'])
 
 events_df = pd.read_csv('Data/Major events.csv')
