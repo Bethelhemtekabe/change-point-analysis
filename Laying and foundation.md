@@ -21,7 +21,10 @@ for statistical significance.
 explicitly distinguishing between observed statistical patterns and proven causal
 relationships.
 
+
+
 Assumptions and Limitations:
+
 Correlation vs. Causality A critical component of the research is the distinction between correlation and causality.
 These two concepts are quite different even though they may seem similar. ● Correlation: Suggests that two variables (an event and an oil price shift) move in a related fashion. It does not prove the event caused the price change.
 
@@ -44,9 +47,17 @@ kind the data is. If the data is non-stationary, it should be differentiated.
 
 ● Volatility Patterns: Oil prices exhibit "volatility clustering"—periods of high volatility followed by more high volatility. This informs the need for GARCH (Generalized Autoregressive Conditional Heteroskedasticity) models rather than standard linear models.
 
+
+
 Change Point Models
-Change point analysis identifies specific moments where the statistical properties (mean or variance) of the price data change significantly. ● Purpose: To mathematically confirm if an event (e.g., a war) created a "structural break" a point where the old rules of the market no longer apply and a new regime begins.
+
+Change point analysis identifies specific moments where the statistical properties (mean or variance) of the price data change significantly.
+
+● Purpose: To mathematically confirm if an event (e.g., a war) created a "structural break" a point where the old rules of the market no longer apply and a new regime begins.
+
+
 
 Limitations
+
 Change point detection often identifies when the data changed but not why. It is sensitive to
 noise; minor market fluctuations can sometimes be misidentified as structural breaks.
