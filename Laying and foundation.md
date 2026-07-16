@@ -14,12 +14,16 @@ during specific events.
 
 ● Step 3: Modeling & Change Point Detection: Apply structural break tests or change
 point detection algorithms to statistically validate whether the identified events
-coincide with regime shifts in the price mean or volatility. ● Step 4: Correlation & Impact Assessment: Quantify the strength of association between events and price movements, moving beyond simple observation to testing
+coincide with regime shifts in the price mean or volatility. 
+
+● Step 4: Correlation & Impact Assessment: Quantify the strength of association between events and price movements, moving beyond simple observation to testing
 for statistical significance.
 
 ● Step 5: Insight Generation & Interpretation: Synthesize the model results,
 explicitly distinguishing between observed statistical patterns and proven causal
 relationships.
+
+
 
 
 
@@ -49,11 +53,15 @@ kind the data is. If the data is non-stationary, it should be differentiated.
 
 
 
+
+
 Change Point Models
 
 Change point analysis identifies specific moments where the statistical properties (mean or variance) of the price data change significantly.
 
 ● Purpose: To mathematically confirm if an event (e.g., a war) created a "structural break" a point where the old rules of the market no longer apply and a new regime begins.
+
+
 
 
 
